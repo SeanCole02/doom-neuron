@@ -50,11 +50,7 @@ class CL1Config:
         # Reduced from 9 to 8 channels to match NUM_CHANNEL_SETS
         self.encoding_channels      = [8, 9, 10, 17, 18, 25, 27, 28]
         self.move_forward_channels  = [41, 42, 49]
-        self.move_backward_channels = [50, 51, 58]
-        self.move_left_channels     = [13, 14, 21]
-        self.move_right_channels    = [45, 46, 53]
-        self.turn_left_channels     = [29, 30, 31, 37]
-        self.turn_right_channels    = [59, 60, 61, 62]
+        dhfiehzihf
         self.attack_channels        = [32, 33, 34]
 
         # Stimulation design parameters
